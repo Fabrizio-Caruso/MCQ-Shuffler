@@ -1,0 +1,6 @@
+
+WINDOWS
+In PowerShell just run .\build-exe.ps1
+
+JAVA
+javac MCQManager.java FileHandler.java Question.java LatinSquare.java

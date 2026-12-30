@@ -1,3 +1,6 @@
 version*.txt
 *.exe
 versions/*
+./java_generic/*.class
+./java_generic/build/*
+./java_generic/dist/*
